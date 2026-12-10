@@ -32,9 +32,7 @@
       --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
@@ -54,7 +52,6 @@
       unicode-bidi: isolate;
     }
 
-    /* Login Overlay */
     #loginScreen {
       min-height: 100vh;
       display: flex;
@@ -99,9 +96,7 @@
       font-size: 14px;
     }
 
-    .field {
-      margin-bottom: 15px;
-    }
+    .field { margin-bottom: 15px; }
 
     .field label {
       display: block;
@@ -138,7 +133,6 @@
       resize: vertical;
     }
 
-    /* Main App Layout */
     #appShell {
       display: none;
       min-height: 100vh;
@@ -199,7 +193,6 @@
       padding: 20px 18px 60px;
     }
 
-    /* Stats Strip */
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
@@ -232,7 +225,6 @@
       margin-top: 2px;
     }
 
-    /* Navigation Tabs */
     .tabs-bar {
       display: flex;
       gap: 8px;
@@ -267,15 +259,9 @@
       color: var(--accent);
     }
 
-    .tab-panel {
-      display: none;
-    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
 
-    .tab-panel.active {
-      display: block;
-    }
-
-    /* Cards & Grids */
     .card {
       background: var(--bg-surface);
       border: 1px solid var(--border);
@@ -327,7 +313,6 @@
       padding: 15px;
     }
 
-    /* Buttons */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -343,47 +328,23 @@
       transition: all 0.16s ease;
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #061224;
-    }
-
-    .btn-primary:hover {
-      filter: brightness(1.08);
-    }
-
-    .btn-success {
-      background: var(--success);
-      color: #041b12;
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: #1f1300;
-    }
-
+    .btn-primary { background: var(--accent); color: #061224; }
+    .btn-primary:hover { filter: brightness(1.08); }
+    .btn-success { background: var(--success); color: #041b12; }
+    .btn-gold { background: var(--gold); color: #1f1300; }
     .btn-danger {
       background: var(--danger-soft);
       border-color: rgba(239, 68, 68, 0.35);
       color: #fca5a5;
     }
-
     .btn-ghost {
       background: rgba(148, 163, 184, 0.08);
       border-color: var(--border);
       color: var(--text-primary);
     }
+    .btn-ghost:hover { border-color: rgba(148, 163, 184, 0.4); }
+    .btn-sm { padding: 6px 11px; font-size: 12px; }
 
-    .btn-ghost:hover {
-      border-color: rgba(148, 163, 184, 0.4);
-    }
-
-    .btn-sm {
-      padding: 6px 11px;
-      font-size: 12px;
-    }
-
-    /* Switch */
     .switch-wrap {
       display: inline-flex;
       align-items: center;
@@ -393,9 +354,7 @@
       font-weight: 700;
     }
 
-    .switch-wrap input {
-      display: none;
-    }
+    .switch-wrap input { display: none; }
 
     .switch-slider {
       width: 42px;
@@ -418,15 +377,9 @@
       transition: transform 0.2s ease;
     }
 
-    .switch-wrap input:checked + .switch-slider {
-      background: var(--success);
-    }
+    .switch-wrap input:checked + .switch-slider { background: var(--success); }
+    .switch-wrap input:checked + .switch-slider::after { transform: translateX(-18px); }
 
-    .switch-wrap input:checked + .switch-slider::after {
-      transform: translateX(-18px);
-    }
-
-    /* Image Preview */
     .img-preview-box {
       margin-top: 8px;
       background: var(--bg-input);
@@ -454,7 +407,6 @@
       word-break: break-all;
     }
 
-    /* Embed Live Preview */
     .discord-preview {
       background: #1e1f22;
       border-radius: var(--radius-md);
@@ -501,7 +453,6 @@
       border-radius: 6px;
     }
 
-    /* Winners & Logs */
     .list-item {
       display: flex;
       align-items: center;
@@ -526,7 +477,6 @@
       margin-bottom: 12px;
     }
 
-    /* Toast */
     #toast {
       position: fixed;
       bottom: 20px;
@@ -541,9 +491,7 @@
       box-shadow: var(--shadow);
     }
 
-    #toast.show {
-      display: block;
-    }
+    #toast.show { display: block; }
 
     #toast.ok {
       background: #064e3b;
@@ -572,25 +520,20 @@
     }
 
     @media (max-width: 640px) {
-      .main-wrap {
-        padding: 14px 12px 54px;
-      }
-      .card {
-        padding: 15px;
-      }
+      .main-wrap { padding: 14px 12px 54px; }
+      .card { padding: 15px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- 1. شاشة تسجيل الدخول -->
   <section id="loginScreen">
     <div class="login-card">
       <div class="brand-badge">تحالف فالهالا • VLH</div>
       <h1>تسجيل الدخول للوحة القيادة</h1>
       <p>إدارة تنبيهات التحالف، الفعاليات الثمانية، فخ الغوليون، وقرعة قلب التحالف.</p>
 
-      <form onsubmit="handleLogin(event)">
+      <form id="loginForm">
         <div class="field">
           <label for="loginUser">اسم المستخدم</label>
           <input type="text" id="loginUser" value="admin" required autocomplete="username" />
@@ -599,14 +542,13 @@
           <label for="loginPass">كلمة المرور</label>
           <input type="password" id="loginPass" value="123123" placeholder="أدخل كلمة المرور" required autocomplete="current-password" />
         </div>
-        <button type="submit" class="btn btn-primary" style="width: 100%; padding: 11px;">دخول إلى اللوحة</button>
+        <button type="submit" id="loginSubmitBtn" class="btn btn-primary" style="width: 100%; padding: 11px;">دخول إلى اللوحة</button>
       </form>
 
       <div id="loginError" style="display:none; margin-top:12px; color:#fca5a5; font-size:13px; font-weight:700;"></div>
     </div>
   </section>
 
-  <!-- 2. الهيكل الرئيسي للوحة التحكم -->
   <div id="appShell">
     <header class="topbar">
       <div class="topbar-inner">
@@ -615,32 +557,29 @@
           <span class="tag-pill">VLH • GMT+3</span>
         </div>
         <div class="topbar-actions">
-          <button class="btn btn-ghost btn-sm" onclick="exportConfigJson()">تصدير JSON</button>
+          <button type="button" class="btn btn-ghost btn-sm" onclick="exportConfigJson()">تصدير JSON</button>
           <label class="btn btn-ghost btn-sm" style="margin:0;">
             استيراد JSON
             <input type="file" accept="application/json" style="display:none;" onchange="importConfigJson(event)" />
           </label>
-          <button class="btn btn-success btn-sm" onclick="saveAllState(true)">حفظ الكل</button>
-          <button class="btn btn-danger btn-sm" onclick="logout()">خروج</button>
+          <button type="button" class="btn btn-success btn-sm" onclick="saveAllState(true)">حفظ الكل</button>
+          <button type="button" class="btn btn-danger btn-sm" onclick="logout()">خروج</button>
         </div>
       </div>
     </header>
 
     <main class="main-wrap">
-      <!-- شريط المؤشرات السريعة -->
       <div class="stats-grid" id="statsGrid"></div>
 
-      <!-- ألسنة التنقل -->
       <nav class="tabs-bar" aria-label="أقسام لوحة التحكم">
-        <button class="tab-btn active" data-tab="sections" onclick="switchTab('sections')">الأقسام والفعاليات (8)</button>
-        <button class="tab-btn" data-tab="weekly" onclick="switchTab('weekly')">المهام الأسبوعية</button>
-        <button class="tab-btn" data-tab="gollion" onclick="switchTab('gollion')">فخ الغوليون</button>
-        <button class="tab-btn" data-tab="lottery" onclick="switchTab('lottery')">قرعة قلب التحالف</button>
-        <button class="tab-btn" data-tab="channels" onclick="switchTab('channels')">القنوات و Webhook</button>
-        <button class="tab-btn" data-tab="settings" onclick="switchTab('settings')">الحساب والجدولة</button>
+        <button type="button" class="tab-btn active" data-tab="sections" onclick="switchTab('sections')">الأقسام والفعاليات (8)</button>
+        <button type="button" class="tab-btn" data-tab="weekly" onclick="switchTab('weekly')">المهام الأسبوعية</button>
+        <button type="button" class="tab-btn" data-tab="gollion" onclick="switchTab('gollion')">فخ الغوليون</button>
+        <button type="button" class="tab-btn" data-tab="lottery" onclick="switchTab('lottery')">قرعة قلب التحالف</button>
+        <button type="button" class="tab-btn" data-tab="channels" onclick="switchTab('channels')">القنوات و Webhook</button>
+        <button type="button" class="tab-btn" data-tab="settings" onclick="switchTab('settings')">الحساب والجدولة</button>
       </nav>
 
-      <!-- تبويب 1: الأقسام الثمانية -->
       <section id="tab-sections" class="tab-panel active">
         <div class="card">
           <div class="card-header">
@@ -653,7 +592,6 @@
         </div>
       </section>
 
-      <!-- تبويب 2: المهام الأسبوعية -->
       <section id="tab-weekly" class="tab-panel">
         <div class="card">
           <div class="card-header">
@@ -661,13 +599,12 @@
               <h2>المهام والرسائل الأسبوعية</h2>
               <p class="card-desc">أضف أو عدّل المهام المجدولة بالأيام والساعات، وحدد صوراً مخصصة لكل مهمة تتجاوز صور القسم.</p>
             </div>
-            <button class="btn btn-primary btn-sm" onclick="addWeeklyTask()">+ إضافة مهمة أسبوعية</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="addWeeklyTask()">+ إضافة مهمة أسبوعية</button>
           </div>
           <div id="weeklyList" class="grid-2"></div>
         </div>
       </section>
 
-      <!-- تبويب 3: فخ الغوليون -->
       <section id="tab-gollion" class="tab-panel">
         <div class="card">
           <div class="card-header">
@@ -702,14 +639,14 @@
               <label for="gollionAnnounceText">رسالة الإعلان</label>
               <textarea id="gollionAnnounceText" onchange="updateGollionField('announceText', this.value)"></textarea>
               <div class="inline-row" style="margin-top:8px;">
-                <button class="btn btn-primary btn-sm" onclick="testGollionStage('announce')">اختبار إعلان فخ الغوليون</button>
+                <button type="button" class="btn btn-primary btn-sm" onclick="testGollionStage('announce')">اختبار إعلان فخ الغوليون</button>
               </div>
             </div>
             <div class="field">
               <label for="gollionDonateText">رسالة التبرع والتحضير</label>
               <textarea id="gollionDonateText" onchange="updateGollionField('donateText', this.value)"></textarea>
               <div class="inline-row" style="margin-top:8px;">
-                <button class="btn btn-gold btn-sm" onclick="testGollionStage('donate')">اختبار رسالة التبرع</button>
+                <button type="button" class="btn btn-gold btn-sm" onclick="testGollionStage('donate')">اختبار رسالة التبرع</button>
               </div>
             </div>
           </div>
@@ -718,32 +655,29 @@
             <label for="gollionCountdownText">رسالة العد التنازلي</label>
             <textarea id="gollionCountdownText" onchange="updateGollionField('countdownText', this.value)"></textarea>
             <div class="inline-row" style="margin-top:8px;">
-              <button class="btn btn-success btn-sm" onclick="testGollionStage('countdown')">اختبار العد التنازلي</button>
+              <button type="button" class="btn btn-success btn-sm" onclick="testGollionStage('countdown')">اختبار العد التنازلي</button>
             </div>
           </div>
 
           <div class="grid-2">
             <div>
               <label class="field">
-                <span>الصورة المصغرة لفخ الغوليون (رابط أو ملف)</span>
+                <span>الصورة المصغرة لفخ الغوليون (رابط مباشر https://...)</span>
                 <input type="text" id="gollionThumbUrl" placeholder="https://..." oninput="updateGollionField('thumbnailUrl', this.value)" />
               </label>
-              <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => { document.getElementById('gollionThumbUrl').value = url; updateGollionField('thumbnailUrl', url); })" />
               <div class="img-preview-box" id="gollionThumbPreview"></div>
             </div>
             <div>
               <label class="field">
-                <span>الصورة السفلية لفخ الغوليون (رابط أو ملف)</span>
+                <span>الصورة السفلية لفخ الغوليون (رابط مباشر https://...)</span>
                 <input type="text" id="gollionImageUrl" placeholder="https://..." oninput="updateGollionField('imageUrl', this.value)" />
               </label>
-              <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => { document.getElementById('gollionImageUrl').value = url; updateGollionField('imageUrl', url); })" />
               <div class="img-preview-box" id="gollionImagePreview"></div>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- تبويب 4: قرعة قلب التحالف -->
       <section id="tab-lottery" class="tab-panel">
         <div id="lotteryEmptyAlert" class="badge-warn" style="display:none;">
           تنبيه: قائمة الأسماء المرشحة في قرعة «قلب التحالف» أصبحت فارغة! أضف أسماء جديدة قبل إجراء السحب القادم.
@@ -771,25 +705,23 @@
             <div class="grid-2">
               <div>
                 <label class="field">
-                  <span>الصورة المصغرة للفائز</span>
+                  <span>الصورة المصغرة للفائز (رابط https://...)</span>
                   <input type="text" id="lotteryThumbUrl" placeholder="https://..." oninput="updateLotteryField('thumbnailUrl', this.value)" />
                 </label>
-                <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => { document.getElementById('lotteryThumbUrl').value = url; updateLotteryField('thumbnailUrl', url); })" />
                 <div class="img-preview-box" id="lotteryThumbPreview"></div>
               </div>
               <div>
                 <label class="field">
-                  <span>الصورة السفلية للفائز</span>
+                  <span>الصورة السفلية للفائز (رابط https://...)</span>
                   <input type="text" id="lotteryImageUrl" placeholder="https://..." oninput="updateLotteryField('imageUrl', this.value)" />
                 </label>
-                <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => { document.getElementById('lotteryImageUrl').value = url; updateLotteryField('imageUrl', url); })" />
                 <div class="img-preview-box" id="lotteryImagePreview"></div>
               </div>
             </div>
 
             <div class="inline-row" style="margin-top:16px;">
-              <button class="btn btn-gold" onclick="drawLotteryWinner(false)">سحب فائز الآن (بدون إرسال)</button>
-              <button class="btn btn-success" onclick="drawLotteryWinner(true)">سحب وإرسال إلى ديسكورد</button>
+              <button type="button" class="btn btn-gold" onclick="drawLotteryWinner(false)">سحب فائز الآن (بدون إرسال)</button>
+              <button type="button" class="btn btn-success" onclick="drawLotteryWinner(true)">سحب وإرسال إلى ديسكورد</button>
             </div>
           </div>
 
@@ -799,14 +731,13 @@
                 <h3>سجل الفائزين السابقين</h3>
                 <p class="card-desc">توثيق جميع عمليات السحب السابقة في قرعة قلب التحالف.</p>
               </div>
-              <button class="btn btn-danger btn-sm" onclick="clearWinnersHistory()">مسح السجل</button>
+              <button type="button" class="btn btn-danger btn-sm" onclick="clearWinnersHistory()">مسح السجل</button>
             </div>
             <div id="winnersList"></div>
           </div>
         </div>
       </section>
 
-      <!-- تبويب 5: القنوات و Webhook -->
       <section id="tab-channels" class="tab-panel">
         <div class="card">
           <div class="card-header">
@@ -814,13 +745,12 @@
               <h2>إدارة قنوات ديسكورد وروابط Webhook</h2>
               <p class="card-desc">ربط كل قناة برابط Webhook الخاص بها وتحديد نطاقها (قسم كامل، مهمة أسبوعية، أو عام) مع إمكانية التفعيل والإيقاف والاختبار.</p>
             </div>
-            <button class="btn btn-primary btn-sm" onclick="addChannel()">+ إضافة قناة جديدة</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="addChannel()">+ إضافة قناة جديدة</button>
           </div>
           <div id="channelsList" class="grid-2"></div>
         </div>
       </section>
 
-      <!-- تبويب 6: الحساب والجدولة -->
       <section id="tab-settings" class="tab-panel">
         <div class="grid-2">
           <div class="card">
@@ -865,7 +795,7 @@
               <input type="password" id="authPasswordInput" placeholder="أدخل كلمة مرور جديدة..." />
             </div>
 
-            <button class="btn btn-success" onclick="saveAuthCredentials()">تحديث بيانات الدخول</button>
+            <button type="button" class="btn btn-success" onclick="saveAuthCredentials()">تحديث بيانات الدخول</button>
           </div>
         </div>
 
@@ -875,7 +805,7 @@
               <h3>سجل العمليات والإرسال الأخير</h3>
               <p class="card-desc">متابعة نتائج الإرسال إلى <code class="mono">/api/send</code> وحفظ البيانات.</p>
             </div>
-            <button class="btn btn-ghost btn-sm" onclick="clearLogs()">مسح السجل</button>
+            <button type="button" class="btn btn-ghost btn-sm" onclick="clearLogs()">مسح السجل</button>
           </div>
           <div id="activityLogs"></div>
         </div>
@@ -886,8 +816,8 @@
   <div id="toast"></div>
 
   <script>
-    const STORAGE_KEY = "valhalla_vlh_dashboard_v2";
-    const SESSION_KEY = "valhalla_vlh_session_v2";
+    const STORAGE_KEY = "valhalla_vlh_dashboard_v3";
+    const SESSION_KEY = "valhalla_vlh_session_v3";
 
     const DEFAULT_SECTIONS = [
       {
@@ -1000,34 +930,10 @@
           defaultChannelId: "ch-events"
         },
         channels: [
-          {
-            id: "ch-events",
-            name: "تنبيهات الفعاليات",
-            scope: "section",
-            enabled: true,
-            webhookUrl: ""
-          },
-          {
-            id: "ch-gollion",
-            name: "فخ الغوليون",
-            scope: "section",
-            enabled: true,
-            webhookUrl: ""
-          },
-          {
-            id: "ch-lottery",
-            name: "قلب التحالف والقرعة",
-            scope: "section",
-            enabled: true,
-            webhookUrl: ""
-          },
-          {
-            id: "ch-weekly",
-            name: "المهام الأسبوعية",
-            scope: "weekly",
-            enabled: true,
-            webhookUrl: ""
-          }
+          { id: "ch-events", name: "تنبيهات الفعاليات", scope: "section", enabled: true, webhookUrl: "" },
+          { id: "ch-gollion", name: "فخ الغوليون", scope: "section", enabled: true, webhookUrl: "" },
+          { id: "ch-lottery", name: "قلب التحالف والقرعة", scope: "section", enabled: true, webhookUrl: "" },
+          { id: "ch-weekly", name: "المهام الأسبوعية", scope: "weekly", enabled: true, webhookUrl: "" }
         ],
         sections: DEFAULT_SECTIONS,
         weeklyTasks: [
@@ -1099,12 +1005,8 @@
           ...base,
           ...parsed,
           auth: {
-            username: parsed.auth?.username && !(parsed.auth.username === "sari" && parsed.auth.password === "VLH2026")
-              ? parsed.auth.username
-              : base.auth.username,
-            password: parsed.auth?.password && !(parsed.auth.username === "sari" && parsed.auth.password === "VLH2026")
-              ? parsed.auth.password
-              : base.auth.password
+            username: parsed.auth?.username ? String(parsed.auth.username) : base.auth.username,
+            password: parsed.auth?.password ? String(parsed.auth.password) : base.auth.password
           },
           settings: { ...base.settings, ...(parsed.settings || {}) },
           gollion: { ...base.gollion, ...(parsed.gollion || {}) },
@@ -1125,16 +1027,19 @@
     }
 
     function saveAllState(showNotification = false) {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {}
       renderStats();
       if (showNotification) {
-        addLog("حفظ الإعدادات", "تم حفظ جميع بيانات اللوحة محلياً بنجاح.", true);
+        addLog("حفظ الإعدادات", "تم حفظ جميع بيانات اللوحة بنجاح.", true);
         showToast("تم حفظ جميع إعدادات اللوحة بنجاح.", true);
       }
     }
 
     function showToast(message, isOk = true) {
       const toast = document.getElementById("toast");
+      if (!toast) return;
       toast.textContent = message;
       toast.className = "show " + (isOk ? "ok" : "err");
       clearTimeout(window.__toastTimer);
@@ -1153,7 +1058,9 @@
         ok
       });
       state.logs = state.logs.slice(0, 40);
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {}
       renderLogs();
     }
 
@@ -1164,26 +1071,40 @@
       showToast("تم مسح سجل العمليات.", true);
     }
 
-    /* تسجيل الدخول */
-    function handleLogin(event) {
-      event.preventDefault();
-      const u = document.getElementById("loginUser").value.trim();
-      const p = document.getElementById("loginPass").value;
+    function attemptLogin() {
+      const userEl = document.getElementById("loginUser");
+      const passEl = document.getElementById("loginPass");
       const errBox = document.getElementById("loginError");
+      const u = (userEl ? userEl.value : "").trim();
+      const p = (passEl ? passEl.value : "").trim();
 
-      if (u === state.auth.username && p === state.auth.password) {
-        sessionStorage.setItem(SESSION_KEY, "1");
-        errBox.style.display = "none";
+      const expectedUser = (state.auth && state.auth.username ? state.auth.username : "admin").trim();
+      const expectedPass = (state.auth && state.auth.password ? state.auth.password : "123123").trim();
+
+      if (u === expectedUser && p === expectedPass) {
+        try {
+          sessionStorage.setItem(SESSION_KEY, "1");
+        } catch {}
+        if (errBox) errBox.style.display = "none";
         mountDashboard();
         showToast(`مرحباً بك ${u} في لوحة فالهالا.`, true);
-      } else {
-        errBox.textContent = "اسم المستخدم أو كلمة المرور غير صحيحة.";
+      } else if (errBox) {
+        errBox.textContent = "اسم المستخدم أو كلمة المرور غير صحيحة (المطلوب: admin / 123123).";
         errBox.style.display = "block";
       }
     }
 
+    function handleLogin(event) {
+      if (event && typeof event.preventDefault === "function") {
+        event.preventDefault();
+      }
+      attemptLogin();
+    }
+
     function logout() {
-      sessionStorage.removeItem(SESSION_KEY);
+      try {
+        sessionStorage.removeItem(SESSION_KEY);
+      } catch {}
       document.getElementById("appShell").style.display = "none";
       document.getElementById("loginScreen").style.display = "flex";
     }
@@ -1194,7 +1115,6 @@
       renderAll();
     }
 
-    /* التنقل بين التبويبات */
     function switchTab(tabName) {
       document.querySelectorAll(".tab-btn").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === tabName);
@@ -1202,23 +1122,6 @@
       document.querySelectorAll(".tab-panel").forEach((panel) => {
         panel.classList.toggle("active", panel.id === "tab-" + tabName);
       });
-    }
-
-    /* رفع الصور كـ Data URL أو رابط */
-    function handleImageFileUpload(event, onLoaded) {
-      const file = event.target.files?.[0];
-      if (!file) return;
-      if (file.size > 1.5 * 1024 * 1024) {
-        showToast("حجم الصورة كبير نسبياً؛ يُفضّل رابط مباشر أو صورة أصغر من 1.5MB.", false);
-      }
-      const reader = new FileReader();
-      reader.onload = () => {
-        if (typeof reader.result === "string") {
-          onLoaded(reader.result);
-          showToast("تم تحميل الصورة في الحقل.", true);
-        }
-      };
-      reader.readAsDataURL(file);
     }
 
     function renderImagePreview(containerId, url) {
@@ -1231,7 +1134,7 @@
       }
       box.innerHTML = `
         <img src="${escapeHtml(clean)}" alt="معاينة" onerror="this.style.opacity='0.25'" />
-        <span class="img-preview-meta">${clean.startsWith("data:") ? "ملف صورة مرفق (Data URL)" : escapeHtml(clean)}</span>
+        <span class="img-preview-meta">${escapeHtml(clean)}</span>
       `;
     }
 
@@ -1255,7 +1158,6 @@
       return (ch.webhookUrl || "").trim();
     }
 
-    /* إرسال حقيقي عبر /api/send مع دعم احتياطي مباشر إذا فتحت الصفحة محلياً بدون خادم */
     async function dispatchToDiscord({ channelId, title, text, color, thumbnailUrl, imageUrl, mentionEveryone, label }) {
       const webhookUrl = resolveWebhookUrl(channelId);
       if (!webhookUrl) {
@@ -1297,7 +1199,6 @@
       }
     }
 
-    /* المؤشرات العلوية */
     function renderStats() {
       const activeSections = state.sections.filter((s) => s.enabled).length;
       const activeChannels = state.channels.filter((c) => c.enabled && c.webhookUrl).length;
@@ -1328,7 +1229,6 @@
       `;
     }
 
-    /* الأقسام الثمانية */
     function renderSections() {
       const container = document.getElementById("sectionsList");
       container.innerHTML = state.sections
@@ -1367,18 +1267,16 @@
             <div class="grid-2">
               <div>
                 <label class="field">
-                  <span>الصورة المصغرة (Thumbnail)</span>
+                  <span>الصورة المصغرة (Thumbnail — https://...)</span>
                   <input type="text" value="${escapeHtml(sec.thumbnailUrl)}" placeholder="https://..." oninput="updateSection(${idx}, 'thumbnailUrl', this.value)" />
                 </label>
-                <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => updateSection(${idx}, 'thumbnailUrl', url))" />
                 <div class="img-preview-box" id="sec-thumb-prev-${idx}"></div>
               </div>
               <div>
                 <label class="field">
-                  <span>الصورة السفلية (Image)</span>
+                  <span>الصورة السفلية (Image — https://...)</span>
                   <input type="text" value="${escapeHtml(sec.imageUrl)}" placeholder="https://..." oninput="updateSection(${idx}, 'imageUrl', this.value)" />
                 </label>
-                <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => updateSection(${idx}, 'imageUrl', url))" />
                 <div class="img-preview-box" id="sec-img-prev-${idx}"></div>
               </div>
             </div>
@@ -1394,7 +1292,7 @@
                   <span>@everyone</span>
                 </label>
               </div>
-              <button class="btn btn-primary btn-sm" onclick="testSection(${idx})">إرسال اختبار القسم</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="testSection(${idx})">إرسال اختبار القسم</button>
             </div>
 
             <div style="margin-top:12px;">
@@ -1446,7 +1344,6 @@
       });
     }
 
-    /* المهام الأسبوعية */
     function renderWeeklyTasks() {
       const container = document.getElementById("weeklyList");
       if (!state.weeklyTasks.length) {
@@ -1463,7 +1360,7 @@
                   <input type="checkbox" ${task.enabled ? "checked" : ""} onchange="updateWeeklyTask(${idx}, 'enabled', this.checked)" />
                   <span class="switch-slider"></span>
                 </label>
-                <button class="btn btn-danger btn-sm" onclick="removeWeeklyTask(${idx})">حذف</button>
+                <button type="button" class="btn btn-danger btn-sm" onclick="removeWeeklyTask(${idx})">حذف</button>
               </div>
             </div>
 
@@ -1507,18 +1404,16 @@
             <div class="grid-2">
               <div>
                 <label class="field">
-                  <span>صورة مصغرة مخصصة للمهمة</span>
+                  <span>صورة مصغرة مخصصة للمهمة (https://...)</span>
                   <input type="text" value="${escapeHtml(task.thumbnailUrl)}" placeholder="https://..." oninput="updateWeeklyTask(${idx}, 'thumbnailUrl', this.value)" />
                 </label>
-                <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => updateWeeklyTask(${idx}, 'thumbnailUrl', url))" />
                 <div class="img-preview-box" id="wk-thumb-prev-${idx}"></div>
               </div>
               <div>
                 <label class="field">
-                  <span>صورة سفلية مخصصة للمهمة</span>
+                  <span>صورة سفلية مخصصة للمهمة (https://...)</span>
                   <input type="text" value="${escapeHtml(task.imageUrl)}" placeholder="https://..." oninput="updateWeeklyTask(${idx}, 'imageUrl', this.value)" />
                 </label>
-                <input type="file" accept="image/*" style="font-size:12px;" onchange="handleImageFileUpload(event, (url) => updateWeeklyTask(${idx}, 'imageUrl', url))" />
                 <div class="img-preview-box" id="wk-img-prev-${idx}"></div>
               </div>
             </div>
@@ -1528,7 +1423,7 @@
                 <input type="checkbox" ${task.mentionEveryone ? "checked" : ""} onchange="updateWeeklyTask(${idx}, 'mentionEveryone', this.checked)" />
                 <span>@everyone</span>
               </label>
-              <button class="btn btn-primary btn-sm" onclick="testWeeklyTask(${idx})">إرسال المهمة الآن</button>
+              <button type="button" class="btn btn-primary btn-sm" onclick="testWeeklyTask(${idx})">إرسال المهمة الآن</button>
             </div>
           </div>
         `)
@@ -1589,7 +1484,6 @@
       });
     }
 
-    /* فخ الغوليون */
     function renderGollion() {
       const g = state.gollion;
       document.getElementById("gollionEnabled").checked = Boolean(g.enabled);
@@ -1632,7 +1526,6 @@
       });
     }
 
-    /* قرعة قلب التحالف */
     function renderLottery() {
       const l = state.lottery;
       document.getElementById("lotteryPoolInput").value = (l.pool || []).join("
@@ -1727,7 +1620,6 @@
       showToast("تم مسح سجل الفائزين.", true);
     }
 
-    /* القنوات و Webhook */
     function renderChannels() {
       const container = document.getElementById("channelsList");
       container.innerHTML = state.channels
@@ -1740,7 +1632,7 @@
                   <input type="checkbox" ${ch.enabled ? "checked" : ""} onchange="updateChannel(${idx}, 'enabled', this.checked)" />
                   <span class="switch-slider"></span>
                 </label>
-                ${state.channels.length > 1 ? `<button class="btn btn-danger btn-sm" onclick="removeChannel(${idx})">حذف</button>` : ""}
+                ${state.channels.length > 1 ? `<button type="button" class="btn btn-danger btn-sm" onclick="removeChannel(${idx})">حذف</button>` : ""}
               </div>
             </div>
 
@@ -1764,7 +1656,7 @@
               <input type="url" value="${escapeHtml(ch.webhookUrl)}" placeholder="https://discord.com/api/webhooks/..." oninput="updateChannel(${idx}, 'webhookUrl', this.value)" />
             </div>
 
-            <button class="btn btn-primary btn-sm" onclick="testChannel(${idx})">اختبار Webhook القناة</button>
+            <button type="button" class="btn btn-primary btn-sm" onclick="testChannel(${idx})">اختبار Webhook القناة</button>
           </div>
         `)
         .join("");
@@ -1820,7 +1712,6 @@
       });
     }
 
-    /* الإعدادات والحساب والسجلات */
     function renderSettings() {
       document.getElementById("timezoneSetting").value = "GMT+3 (Asia/Bahrain - Asia/Riyadh)";
       document.getElementById("cycleStartSetting").value = state.settings.cycleStartIso || "2026-12-10T00:00";
@@ -1869,7 +1760,6 @@
         .join("");
     }
 
-    /* تصدير واستيراد JSON */
     function exportConfigJson() {
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
@@ -1888,7 +1778,9 @@
       reader.onload = () => {
         try {
           const imported = JSON.parse(String(reader.result || "{}"));
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(imported));
+          try {
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(imported));
+          } catch {}
           state = loadState();
           renderAll();
           showToast("تم استيراد الإعدادات وتحديث اللوحة بنجاح.", true);
@@ -1910,9 +1802,24 @@
       renderLogs();
     }
 
-    if (sessionStorage.getItem(SESSION_KEY) === "1") {
-      mountDashboard();
-    }
+    document.addEventListener("DOMContentLoaded", () => {
+      const form = document.getElementById("loginForm");
+      if (form) {
+        form.addEventListener("submit", handleLogin);
+      }
+      const btn = document.getElementById("loginSubmitBtn");
+      if (btn) {
+        btn.addEventListener("click", (e) => {
+          e.preventDefault();
+          attemptLogin();
+        });
+      }
+      try {
+        if (sessionStorage.getItem(SESSION_KEY) === "1") {
+          mountDashboard();
+        }
+      } catch {}
+    });
   </script>
 </body>
 </html>
