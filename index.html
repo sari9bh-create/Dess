@@ -527,7 +527,7 @@
 </head>
 <body>
 
-  <section id="loginScreen">
+  <section id="loginScreen" style="display:none;">
     <div class="login-card">
       <div class="brand-badge">تحالف فالهالا • VLH</div>
       <h1>تسجيل الدخول للوحة القيادة</h1>
@@ -549,7 +549,7 @@
     </div>
   </section>
 
-  <div id="appShell">
+  <div id="appShell" style="display:block;">
     <header class="topbar">
       <div class="topbar-inner">
         <div class="topbar-title">
@@ -1814,12 +1814,12 @@
           attemptLogin();
         });
       }
-      try {
-        if (sessionStorage.getItem(SESSION_KEY) === "1") {
-          mountDashboard();
-        }
-      } catch {}
+      mountDashboard();
     });
+
+    if (document.readyState === "interactive" || document.readyState === "complete") {
+      mountDashboard();
+    }
   </script>
 </body>
 </html>
