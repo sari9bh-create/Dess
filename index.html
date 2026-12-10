@@ -31,9 +31,7 @@
       --radius-sm: 9px;
       --shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
     }
-
     * { box-sizing: border-box; }
-
     body {
       margin: 0;
       font-family: 'Cairo', Tahoma, Arial, sans-serif;
@@ -45,13 +43,11 @@
       min-height: 100vh;
       line-height: 1.65;
     }
-
     code, pre, .mono {
       font-family: 'IBM Plex Mono', monospace;
       direction: ltr;
       unicode-bidi: isolate;
     }
-
     #loginScreen {
       min-height: 100vh;
       display: flex;
@@ -59,7 +55,6 @@
       justify-content: center;
       padding: 20px;
     }
-
     .login-card {
       width: 100%;
       max-width: 430px;
@@ -69,7 +64,6 @@
       padding: 30px 26px;
       box-shadow: var(--shadow);
     }
-
     .brand-badge {
       display: inline-flex;
       align-items: center;
@@ -83,21 +77,17 @@
       font-weight: 700;
       margin-bottom: 14px;
     }
-
     .login-card h1 {
       margin: 0 0 6px;
       font-size: 24px;
       font-weight: 800;
     }
-
     .login-card p {
       margin: 0 0 22px;
       color: var(--text-secondary);
       font-size: 14px;
     }
-
     .field { margin-bottom: 15px; }
-
     .field label {
       display: block;
       font-size: 13px;
@@ -105,7 +95,6 @@
       color: var(--text-primary);
       margin-bottom: 6px;
     }
-
     .field input,
     .field select,
     .field textarea {
@@ -119,7 +108,6 @@
       font-size: 14px;
       transition: border-color 0.2s ease, box-shadow 0.2s ease;
     }
-
     .field input:focus,
     .field select:focus,
     .field textarea:focus {
@@ -127,17 +115,14 @@
       border-color: var(--accent);
       box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.16);
     }
-
     .field textarea {
       min-height: 110px;
       resize: vertical;
     }
-
     #appShell {
       display: none;
       min-height: 100vh;
     }
-
     .topbar {
       position: sticky;
       top: 0;
@@ -147,7 +132,6 @@
       border-bottom: 1px solid var(--border);
       padding: 12px 18px;
     }
-
     .topbar-inner {
       max-width: 1320px;
       margin: 0 auto;
@@ -157,19 +141,16 @@
       gap: 12px;
       flex-wrap: wrap;
     }
-
     .topbar-title {
       display: flex;
       align-items: center;
       gap: 10px;
     }
-
     .topbar-title h1 {
       margin: 0;
       font-size: 18px;
       font-weight: 800;
     }
-
     .tag-pill {
       background: var(--gold-soft);
       color: var(--gold);
@@ -179,52 +160,44 @@
       padding: 2px 10px;
       border-radius: 999px;
     }
-
     .topbar-actions {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
     }
-
     .main-wrap {
       max-width: 1320px;
       margin: 0 auto;
       padding: 20px 18px 60px;
     }
-
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 12px;
       margin-bottom: 18px;
     }
-
     .stat-box {
       background: var(--bg-surface);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
       padding: 14px 16px;
     }
-
     .stat-label {
       font-size: 12px;
       color: var(--text-secondary);
       margin-bottom: 4px;
     }
-
     .stat-value {
       font-size: 20px;
       font-weight: 800;
       color: var(--text-primary);
     }
-
     .stat-sub {
       font-size: 11px;
       color: var(--text-muted);
       margin-top: 2px;
     }
-
     .tabs-bar {
       display: flex;
       gap: 8px;
@@ -233,7 +206,6 @@
       margin-bottom: 20px;
       scrollbar-width: thin;
     }
-
     .tab-btn {
       background: var(--bg-surface);
       border: 1px solid var(--border);
@@ -247,21 +219,17 @@
       white-space: nowrap;
       transition: all 0.18s ease;
     }
-
     .tab-btn:hover {
       color: var(--text-primary);
       border-color: rgba(148, 163, 184, 0.35);
     }
-
     .tab-btn.active {
       background: var(--accent-soft);
       border-color: var(--accent);
       color: var(--accent);
     }
-
     .tab-panel { display: none; }
     .tab-panel.active { display: block; }
-
     .card {
       background: var(--bg-surface);
       border: 1px solid var(--border);
@@ -269,7 +237,6 @@
       padding: 20px;
       margin-bottom: 16px;
     }
-
     .card-header {
       display: flex;
       align-items: center;
@@ -280,39 +247,33 @@
       padding-bottom: 12px;
       border-bottom: 1px solid var(--border);
     }
-
     .card-header h2,
     .card-header h3 {
       margin: 0;
       font-size: 17px;
       font-weight: 800;
     }
-
     .card-desc {
       margin: 4px 0 0;
       font-size: 13px;
       color: var(--text-secondary);
     }
-
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
       gap: 14px;
     }
-
     .grid-3 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
       gap: 14px;
     }
-
     .subcard {
       background: var(--bg-elevated);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
       padding: 15px;
     }
-
     .btn {
       display: inline-flex;
       align-items: center;
@@ -327,7 +288,6 @@
       cursor: pointer;
       transition: all 0.16s ease;
     }
-
     .btn-primary { background: var(--accent); color: #061224; }
     .btn-primary:hover { filter: brightness(1.08); }
     .btn-success { background: var(--success); color: #041b12; }
@@ -344,7 +304,6 @@
     }
     .btn-ghost:hover { border-color: rgba(148, 163, 184, 0.4); }
     .btn-sm { padding: 6px 11px; font-size: 12px; }
-
     .switch-wrap {
       display: inline-flex;
       align-items: center;
@@ -353,9 +312,7 @@
       font-size: 13px;
       font-weight: 700;
     }
-
     .switch-wrap input { display: none; }
-
     .switch-slider {
       width: 42px;
       height: 24px;
@@ -364,7 +321,6 @@
       position: relative;
       transition: background 0.2s ease;
     }
-
     .switch-slider::after {
       content: "";
       width: 18px;
@@ -376,10 +332,8 @@
       right: 3px;
       transition: transform 0.2s ease;
     }
-
     .switch-wrap input:checked + .switch-slider { background: var(--success); }
     .switch-wrap input:checked + .switch-slider::after { transform: translateX(-18px); }
-
     .img-preview-box {
       margin-top: 8px;
       background: var(--bg-input);
@@ -391,7 +345,6 @@
       gap: 10px;
       min-height: 58px;
     }
-
     .img-preview-box img {
       width: 48px;
       height: 48px;
@@ -400,20 +353,17 @@
       border: 1px solid var(--border);
       background: #050811;
     }
-
     .img-preview-meta {
       font-size: 12px;
       color: var(--text-secondary);
       word-break: break-all;
     }
-
     .discord-preview {
       background: #1e1f22;
       border-radius: var(--radius-md);
       padding: 14px;
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
-
     .discord-embed {
       border-right: 4px solid #38bdf8;
       background: #2b2d31;
@@ -423,20 +373,17 @@
       justify-content: space-between;
       gap: 12px;
     }
-
     .discord-embed-title {
       font-weight: 800;
       font-size: 14px;
       color: #f2f3f5;
       margin-bottom: 6px;
     }
-
     .discord-embed-desc {
       font-size: 13px;
       color: #dbdee1;
       white-space: pre-line;
     }
-
     .discord-embed-thumb {
       width: 64px;
       height: 64px;
@@ -444,7 +391,6 @@
       object-fit: cover;
       flex-shrink: 0;
     }
-
     .discord-embed-banner {
       margin-top: 10px;
       width: 100%;
@@ -452,7 +398,6 @@
       object-fit: cover;
       border-radius: 6px;
     }
-
     .list-item {
       display: flex;
       align-items: center;
@@ -465,7 +410,6 @@
       margin-bottom: 8px;
       font-size: 13px;
     }
-
     .badge-warn {
       background: var(--danger-soft);
       color: #fca5a5;
@@ -476,7 +420,6 @@
       font-weight: 700;
       margin-bottom: 12px;
     }
-
     #toast {
       position: fixed;
       bottom: 20px;
@@ -490,35 +433,29 @@
       display: none;
       box-shadow: var(--shadow);
     }
-
     #toast.show { display: block; }
-
     #toast.ok {
       background: #064e3b;
       border: 1px solid #10b981;
       color: #ecfdf5;
     }
-
     #toast.err {
       background: #7f1d1d;
       border: 1px solid #ef4444;
       color: #fef2f2;
     }
-
     .inline-row {
       display: flex;
       gap: 8px;
       align-items: center;
       flex-wrap: wrap;
     }
-
     .color-input {
       width: 56px !important;
       height: 40px;
       padding: 3px !important;
       cursor: pointer;
     }
-
     @media (max-width: 640px) {
       .main-wrap { padding: 14px 12px 54px; }
       .card { padding: 15px; }
@@ -526,13 +463,11 @@
   </style>
 </head>
 <body>
-
   <section id="loginScreen" style="display:none;">
     <div class="login-card">
       <div class="brand-badge">تحالف فالهالا • VLH</div>
       <h1>تسجيل الدخول للوحة القيادة</h1>
       <p>إدارة تنبيهات التحالف، الفعاليات الثمانية، فخ الغوليون، وقرعة قلب التحالف.</p>
-
       <form id="loginForm">
         <div class="field">
           <label for="loginUser">اسم المستخدم</label>
@@ -544,11 +479,9 @@
         </div>
         <button type="submit" id="loginSubmitBtn" class="btn btn-primary" style="width: 100%; padding: 11px;">دخول إلى اللوحة</button>
       </form>
-
       <div id="loginError" style="display:none; margin-top:12px; color:#fca5a5; font-size:13px; font-weight:700;"></div>
     </div>
   </section>
-
   <div id="appShell" style="display:block;">
     <header class="topbar">
       <div class="topbar-inner">
@@ -567,10 +500,8 @@
         </div>
       </div>
     </header>
-
     <main class="main-wrap">
       <div class="stats-grid" id="statsGrid"></div>
-
       <nav class="tabs-bar" aria-label="أقسام لوحة التحكم">
         <button type="button" class="tab-btn active" data-tab="sections" onclick="switchTab('sections')">الأقسام والفعاليات (8)</button>
         <button type="button" class="tab-btn" data-tab="weekly" onclick="switchTab('weekly')">المهام الأسبوعية</button>
@@ -579,7 +510,6 @@
         <button type="button" class="tab-btn" data-tab="channels" onclick="switchTab('channels')">القنوات و Webhook</button>
         <button type="button" class="tab-btn" data-tab="settings" onclick="switchTab('settings')">الحساب والجدولة</button>
       </nav>
-
       <section id="tab-sections" class="tab-panel active">
         <div class="card">
           <div class="card-header">
@@ -591,7 +521,6 @@
           <div id="sectionsList" class="grid-2"></div>
         </div>
       </section>
-
       <section id="tab-weekly" class="tab-panel">
         <div class="card">
           <div class="card-header">
@@ -604,7 +533,6 @@
           <div id="weeklyList" class="grid-2"></div>
         </div>
       </section>
-
       <section id="tab-gollion" class="tab-panel">
         <div class="card">
           <div class="card-header">
@@ -618,7 +546,6 @@
               <span>تفعيل الدورة</span>
             </label>
           </div>
-
           <div class="grid-3">
             <div class="field">
               <label for="gollionOffsetStart">إزاحة البداية (دقائق من بداية الدورة)</label>
@@ -633,7 +560,6 @@
               <input type="number" id="gollionOffsetEnd" onchange="updateGollionField('offsetEndMinutes', Number(this.value))" />
             </div>
           </div>
-
           <div class="grid-2">
             <div class="field">
               <label for="gollionAnnounceText">رسالة الإعلان</label>
@@ -650,7 +576,6 @@
               </div>
             </div>
           </div>
-
           <div class="field">
             <label for="gollionCountdownText">رسالة العد التنازلي</label>
             <textarea id="gollionCountdownText" onchange="updateGollionField('countdownText', this.value)"></textarea>
@@ -658,7 +583,6 @@
               <button type="button" class="btn btn-success btn-sm" onclick="testGollionStage('countdown')">اختبار العد التنازلي</button>
             </div>
           </div>
-
           <div class="grid-2">
             <div>
               <label class="field">
@@ -677,12 +601,10 @@
           </div>
         </div>
       </section>
-
       <section id="tab-lottery" class="tab-panel">
         <div id="lotteryEmptyAlert" class="badge-warn" style="display:none;">
           تنبيه: قائمة الأسماء المرشحة في قرعة «قلب التحالف» أصبحت فارغة! أضف أسماء جديدة قبل إجراء السحب القادم.
         </div>
-
         <div class="grid-2">
           <div class="card">
             <div class="card-header">
@@ -691,17 +613,14 @@
                 <p class="card-desc">أدخل اسماً واحداً في كل سطر. عند السحب يتم اختيار فائز وإزالته من القائمة المرشحة وتوثيقه في سجل الفائزين.</p>
               </div>
             </div>
-
             <div class="field">
               <label for="lotteryPoolInput">قائمة الأسماء المرشحة (اسم في كل سطر)</label>
               <textarea id="lotteryPoolInput" style="min-height:160px;" onchange="updateLotteryPoolFromText(this.value)"></textarea>
             </div>
-
             <div class="field">
               <label for="lotteryMessageTemplate">نص رسالة الفوز (استخدم <code class="mono">{name}</code> لاسم الفائز)</label>
               <textarea id="lotteryMessageTemplate" onchange="updateLotteryField('messageTemplate', this.value)"></textarea>
             </div>
-
             <div class="grid-2">
               <div>
                 <label class="field">
@@ -718,13 +637,11 @@
                 <div class="img-preview-box" id="lotteryImagePreview"></div>
               </div>
             </div>
-
             <div class="inline-row" style="margin-top:16px;">
               <button type="button" class="btn btn-gold" onclick="drawLotteryWinner(false)">سحب فائز الآن (بدون إرسال)</button>
               <button type="button" class="btn btn-success" onclick="drawLotteryWinner(true)">سحب وإرسال إلى ديسكورد</button>
             </div>
           </div>
-
           <div class="card">
             <div class="card-header">
               <div>
@@ -737,7 +654,6 @@
           </div>
         </div>
       </section>
-
       <section id="tab-channels" class="tab-panel">
         <div class="card">
           <div class="card-header">
@@ -750,7 +666,6 @@
           <div id="channelsList" class="grid-2"></div>
         </div>
       </section>
-
       <section id="tab-settings" class="tab-panel">
         <div class="grid-2">
           <div class="card">
@@ -760,23 +675,19 @@
                 <p class="card-desc">ضبط المنطقة الزمنية المعتمدة (GMT+3) وتاريخ/وقت بداية الدورة المرجعية.</p>
               </div>
             </div>
-
             <div class="field">
               <label for="timezoneSetting">المنطقة الزمنية</label>
               <input type="text" id="timezoneSetting" value="GMT+3 (Asia/Bahrain - Asia/Riyadh)" readonly />
             </div>
-
             <div class="field">
               <label for="cycleStartSetting">تاريخ ووقت بداية الدورة المرجعية (GMT+3)</label>
               <input type="datetime-local" id="cycleStartSetting" onchange="updateSettingsField('cycleStartIso', this.value)" />
             </div>
-
             <div class="field">
               <label for="defaultChannelSelect">القناة الافتراضية للاختبارات والتنبيهات العامة</label>
               <select id="defaultChannelSelect" onchange="updateSettingsField('defaultChannelId', this.value)"></select>
             </div>
           </div>
-
           <div class="card">
             <div class="card-header">
               <div>
@@ -784,21 +695,17 @@
                 <p class="card-desc">تحديث اسم المستخدم وكلمة المرور الخاصة بالدخول إلى لوحة التحكم.</p>
               </div>
             </div>
-
             <div class="field">
               <label for="authUsernameInput">اسم المستخدم</label>
               <input type="text" id="authUsernameInput" />
             </div>
-
             <div class="field">
               <label for="authPasswordInput">كلمة المرور الجديدة</label>
               <input type="password" id="authPasswordInput" placeholder="أدخل كلمة مرور جديدة..." />
             </div>
-
             <button type="button" class="btn btn-success" onclick="saveAuthCredentials()">تحديث بيانات الدخول</button>
           </div>
         </div>
-
         <div class="card">
           <div class="card-header">
             <div>
@@ -812,13 +719,10 @@
       </section>
     </main>
   </div>
-
   <div id="toast"></div>
-
   <script>
     const STORAGE_KEY = "valhalla_vlh_dashboard_v3";
     const SESSION_KEY = "valhalla_vlh_session_v3";
-
     const DEFAULT_SECTIONS = [
       {
         id: "arcadia",
@@ -917,7 +821,6 @@
         mentionEveryone: false
       }
     ];
-
     function createDefaultState() {
       return {
         auth: {
@@ -992,9 +895,7 @@
         logs: []
       };
     }
-
     let state = loadState();
-
     function loadState() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
@@ -1025,7 +926,6 @@
         return createDefaultState();
       }
     }
-
     function saveAllState(showNotification = false) {
       try {
         localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
@@ -1036,7 +936,6 @@
         showToast("تم حفظ جميع إعدادات اللوحة بنجاح.", true);
       }
     }
-
     function showToast(message, isOk = true) {
       const toast = document.getElementById("toast");
       if (!toast) return;
@@ -1047,7 +946,6 @@
         toast.className = "";
       }, 3400);
     }
-
     function addLog(action, detail, ok = true) {
       const now = new Date().toLocaleString("ar-BH", { timeZone: "Asia/Bahrain" });
       state.logs.unshift({
@@ -1063,24 +961,20 @@
       } catch {}
       renderLogs();
     }
-
     function clearLogs() {
       state.logs = [];
       saveAllState(false);
       renderLogs();
       showToast("تم مسح سجل العمليات.", true);
     }
-
     function attemptLogin() {
       const userEl = document.getElementById("loginUser");
       const passEl = document.getElementById("loginPass");
       const errBox = document.getElementById("loginError");
       const u = (userEl ? userEl.value : "").trim();
       const p = (passEl ? passEl.value : "").trim();
-
       const expectedUser = (state.auth && state.auth.username ? state.auth.username : "admin").trim();
       const expectedPass = (state.auth && state.auth.password ? state.auth.password : "123123").trim();
-
       if (u === expectedUser && p === expectedPass) {
         try {
           sessionStorage.setItem(SESSION_KEY, "1");
@@ -1093,14 +987,12 @@
         errBox.style.display = "block";
       }
     }
-
     function handleLogin(event) {
       if (event && typeof event.preventDefault === "function") {
         event.preventDefault();
       }
       attemptLogin();
     }
-
     function logout() {
       try {
         sessionStorage.removeItem(SESSION_KEY);
@@ -1108,13 +1000,11 @@
       document.getElementById("appShell").style.display = "none";
       document.getElementById("loginScreen").style.display = "flex";
     }
-
     function mountDashboard() {
       document.getElementById("loginScreen").style.display = "none";
       document.getElementById("appShell").style.display = "block";
       renderAll();
     }
-
     function switchTab(tabName) {
       document.querySelectorAll(".tab-btn").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.tab === tabName);
@@ -1123,7 +1013,6 @@
         panel.classList.toggle("active", panel.id === "tab-" + tabName);
       });
     }
-
     function renderImagePreview(containerId, url) {
       const box = document.getElementById(containerId);
       if (!box) return;
@@ -1137,7 +1026,6 @@
         <span class="img-preview-meta">${escapeHtml(clean)}</span>
       `;
     }
-
     function escapeHtml(str) {
       return String(str || "")
         .replace(/&/g, "&amp;")
@@ -1145,19 +1033,16 @@
         .replace(/>/g, "&gt;")
         .replace(/"/g, "&quot;");
     }
-
     function getChannelOptionsHtml(selectedId) {
       return state.channels
         .map((ch) => `<option value="${escapeHtml(ch.id)}" ${ch.id === selectedId ? "selected" : ""}>${escapeHtml(ch.name)} (${escapeHtml(ch.scope)})</option>`)
-        .join("");
+        .join("\n");
     }
-
     function resolveWebhookUrl(channelId) {
       const ch = state.channels.find((c) => c.id === channelId) || state.channels.find((c) => c.id === state.settings.defaultChannelId);
       if (!ch || !ch.enabled) return "";
       return (ch.webhookUrl || "").trim();
     }
-
     async function dispatchToDiscord({ channelId, title, text, color, thumbnailUrl, imageUrl, mentionEveryone, label }) {
       const webhookUrl = resolveWebhookUrl(channelId);
       if (!webhookUrl) {
@@ -1165,10 +1050,8 @@
         showToast("يرجى ضبط رابط Webhook مفعّل للقناة أولاً.", false);
         return;
       }
-
       const hexColor = parseInt(String(color || "#38bdf8").replace("#", ""), 16);
       const safeColor = Number.isNaN(hexColor) ? 0x38bdf8 : hexColor;
-
       const bodyPayload = {
         webhookUrl,
         title: title || "",
@@ -1178,7 +1061,6 @@
         imageUrl: (imageUrl || "").trim(),
         mentionEveryone: Boolean(mentionEveryone)
       };
-
       try {
         const res = await fetch("/api/send", {
           method: "POST",
@@ -1198,13 +1080,11 @@
         showToast("تعذر الاتصال بالخادم /api/send. تحقق من النشر على Vercel.", false);
       }
     }
-
     function renderStats() {
       const activeSections = state.sections.filter((s) => s.enabled).length;
       const activeChannels = state.channels.filter((c) => c.enabled && c.webhookUrl).length;
       const poolCount = state.lottery.pool.length;
       const winnersCount = state.lottery.winners.length;
-
       document.getElementById("statsGrid").innerHTML = `
         <div class="stat-box">
           <div class="stat-label">الأقسام المفعّلة</div>
@@ -1228,7 +1108,6 @@
         </div>
       `;
     }
-
     function renderSections() {
       const container = document.getElementById("sectionsList");
       container.innerHTML = state.sections
@@ -1245,7 +1124,6 @@
                 <span>${sec.enabled ? "مفعّل" : "معطّل"}</span>
               </label>
             </div>
-
             <div class="grid-2">
               <div class="field">
                 <label>عنوان الرسالة</label>
@@ -1258,12 +1136,10 @@
                 </select>
               </div>
             </div>
-
             <div class="field">
               <label>نص الرسالة</label>
               <textarea oninput="updateSection(${idx}, 'message', this.value)">${escapeHtml(sec.message)}</textarea>
             </div>
-
             <div class="grid-2">
               <div>
                 <label class="field">
@@ -1280,7 +1156,6 @@
                 <div class="img-preview-box" id="sec-img-prev-${idx}"></div>
               </div>
             </div>
-
             <div class="inline-row" style="margin-top:12px; justify-content:space-between;">
               <div class="inline-row">
                 <label class="field" style="margin:0; display:flex; align-items:center; gap:6px;">
@@ -1294,7 +1169,6 @@
               </div>
               <button type="button" class="btn btn-primary btn-sm" onclick="testSection(${idx})">إرسال اختبار القسم</button>
             </div>
-
             <div style="margin-top:12px;">
               <div style="font-size:11px; color:var(--text-muted); margin-bottom:5px;">معاينة البطاقة في ديسكورد:</div>
               <div class="discord-preview">
@@ -1310,14 +1184,12 @@
             </div>
           </div>
         `)
-        .join("");
-
+        .join("\n");
       state.sections.forEach((sec, idx) => {
         renderImagePreview(`sec-thumb-prev-${idx}`, sec.thumbnailUrl);
         renderImagePreview(`sec-img-prev-${idx}`, sec.imageUrl);
       });
     }
-
     function updateSection(idx, key, val) {
       state.sections[idx][key] = val;
       saveAllState(false);
@@ -1325,7 +1197,6 @@
         renderSections();
       }
     }
-
     function testSection(idx) {
       const sec = state.sections[idx];
       if (!sec.enabled) {
@@ -1343,7 +1214,6 @@
         label: `اختبار قسم: ${sec.name}`
       });
     }
-
     function renderWeeklyTasks() {
       const container = document.getElementById("weeklyList");
       if (!state.weeklyTasks.length) {
@@ -1363,7 +1233,6 @@
                 <button type="button" class="btn btn-danger btn-sm" onclick="removeWeeklyTask(${idx})">حذف</button>
               </div>
             </div>
-
             <div class="grid-3">
               <div class="field">
                 <label>اسم المهمة</label>
@@ -1374,7 +1243,7 @@
                 <select onchange="updateWeeklyTask(${idx}, 'day', this.value)">
                   ${["السبت", "الأحد", "الاثنين", "الثلاثاء", "الأربعاء", "الخميس", "الجمعة"]
                     .map((d) => `<option value="${d}" ${task.day === d ? "selected" : ""}>${d}</option>`)
-                    .join("")}
+                    .join("\n")}
                 </select>
               </div>
               <div class="field">
@@ -1382,7 +1251,6 @@
                 <input type="time" value="${escapeHtml(task.time)}" oninput="updateWeeklyTask(${idx}, 'time', this.value)" />
               </div>
             </div>
-
             <div class="grid-2">
               <div class="field">
                 <label>عنوان التنبيه</label>
@@ -1395,12 +1263,10 @@
                 </select>
               </div>
             </div>
-
             <div class="field">
               <label>نص الرسالة</label>
               <textarea oninput="updateWeeklyTask(${idx}, 'message', this.value)">${escapeHtml(task.message)}</textarea>
             </div>
-
             <div class="grid-2">
               <div>
                 <label class="field">
@@ -1417,7 +1283,6 @@
                 <div class="img-preview-box" id="wk-img-prev-${idx}"></div>
               </div>
             </div>
-
             <div class="inline-row" style="margin-top:12px; justify-content:space-between;">
               <label style="font-size:12px; display:flex; align-items:center; gap:5px; cursor:pointer;">
                 <input type="checkbox" ${task.mentionEveryone ? "checked" : ""} onchange="updateWeeklyTask(${idx}, 'mentionEveryone', this.checked)" />
@@ -1427,14 +1292,12 @@
             </div>
           </div>
         `)
-        .join("");
-
+        .join("\n");
       state.weeklyTasks.forEach((task, idx) => {
         renderImagePreview(`wk-thumb-prev-${idx}`, task.thumbnailUrl);
         renderImagePreview(`wk-img-prev-${idx}`, task.imageUrl);
       });
     }
-
     function addWeeklyTask() {
       state.weeklyTasks.push({
         id: "wk-" + Date.now(),
@@ -1454,7 +1317,6 @@
       renderWeeklyTasks();
       showToast("تمت إضافة مهمة أسبوعية جديدة.", true);
     }
-
     function updateWeeklyTask(idx, key, val) {
       state.weeklyTasks[idx][key] = val;
       saveAllState(false);
@@ -1462,14 +1324,12 @@
         renderWeeklyTasks();
       }
     }
-
     function removeWeeklyTask(idx) {
       state.weeklyTasks.splice(idx, 1);
       saveAllState(false);
       renderWeeklyTasks();
       showToast("تم حذف المهمة الأسبوعية.", true);
     }
-
     function testWeeklyTask(idx) {
       const task = state.weeklyTasks[idx];
       dispatchToDiscord({
@@ -1483,7 +1343,6 @@
         label: `اختبار مهمة أسبوعية: ${task.name}`
       });
     }
-
     function renderGollion() {
       const g = state.gollion;
       document.getElementById("gollionEnabled").checked = Boolean(g.enabled);
@@ -1498,14 +1357,12 @@
       renderImagePreview("gollionThumbPreview", g.thumbnailUrl);
       renderImagePreview("gollionImagePreview", g.imageUrl);
     }
-
     function updateGollionField(key, val) {
       state.gollion[key] = val;
       saveAllState(false);
       if (key === "thumbnailUrl") renderImagePreview("gollionThumbPreview", val);
       if (key === "imageUrl") renderImagePreview("gollionImagePreview", val);
     }
-
     function testGollionStage(stage) {
       const g = state.gollion;
       const map = {
@@ -1525,19 +1382,15 @@
         label: `فخ الغوليون (${stage})`
       });
     }
-
     function renderLottery() {
       const l = state.lottery;
-      document.getElementById("lotteryPoolInput").value = (l.pool || []).join("
-");
+      document.getElementById("lotteryPoolInput").value = (l.pool || []).join("\n");
       document.getElementById("lotteryMessageTemplate").value = l.messageTemplate || "";
       document.getElementById("lotteryThumbUrl").value = l.thumbnailUrl || "";
       document.getElementById("lotteryImageUrl").value = l.imageUrl || "";
       renderImagePreview("lotteryThumbPreview", l.thumbnailUrl);
       renderImagePreview("lotteryImagePreview", l.imageUrl);
-
       document.getElementById("lotteryEmptyAlert").style.display = (l.pool || []).length === 0 ? "block" : "none";
-
       const winnersEl = document.getElementById("winnersList");
       if (!l.winners || !l.winners.length) {
         winnersEl.innerHTML = '<div class="list-item" style="color:var(--text-secondary);">لا يوجد فائزون مسجلون حتى الآن.</div>';
@@ -1553,27 +1406,20 @@
             <span class="tag-pill">${w.sent ? "أُرسل لديسكورد" : "سحب فقط"}</span>
           </div>
         `)
-        .join("");
+        .join("\n");
     }
-
     function updateLotteryPoolFromText(text) {
       state.lottery.pool = text
-        .split(/
-?
-/)
-        .map((s) => s.trim())
-        .filter(Boolean);
+        .split(/\r?\n/)
       saveAllState(false);
       renderLottery();
     }
-
     function updateLotteryField(key, val) {
       state.lottery[key] = val;
       saveAllState(false);
       if (key === "thumbnailUrl") renderImagePreview("lotteryThumbPreview", val);
       if (key === "imageUrl") renderImagePreview("lotteryImagePreview", val);
     }
-
     function drawLotteryWinner(sendToDiscord) {
       const pool = state.lottery.pool || [];
       if (!pool.length) {
@@ -1581,21 +1427,17 @@
         showToast("قائمة المرشحين فارغة! أضف أسماء أولاً.", false);
         return;
       }
-
       const randomIdx = Math.floor(Math.random() * pool.length);
       const [winnerName] = pool.splice(randomIdx, 1);
       const formattedMessage = (state.lottery.messageTemplate || "الفائز في قلب التحالف: **{name}**").replace(/\{name\}/g, winnerName);
       const dateStr = new Date().toLocaleString("ar-BH", { timeZone: "Asia/Bahrain" });
-
       state.lottery.winners.unshift({
         name: winnerName,
         date: dateStr,
         sent: Boolean(sendToDiscord)
       });
-
       saveAllState(false);
       renderLottery();
-
       if (sendToDiscord) {
         dispatchToDiscord({
           channelId: state.lottery.channelId || "ch-lottery",
@@ -1612,14 +1454,12 @@
         showToast(`تم اختيار الفائز: ${winnerName}`, true);
       }
     }
-
     function clearWinnersHistory() {
       state.lottery.winners = [];
       saveAllState(false);
       renderLottery();
       showToast("تم مسح سجل الفائزين.", true);
     }
-
     function renderChannels() {
       const container = document.getElementById("channelsList");
       container.innerHTML = state.channels
@@ -1635,7 +1475,6 @@
                 ${state.channels.length > 1 ? `<button type="button" class="btn btn-danger btn-sm" onclick="removeChannel(${idx})">حذف</button>` : ""}
               </div>
             </div>
-
             <div class="grid-2">
               <div class="field">
                 <label>اسم القناة</label>
@@ -1650,23 +1489,19 @@
                 </select>
               </div>
             </div>
-
             <div class="field">
               <label>رابط Discord Webhook</label>
               <input type="url" value="${escapeHtml(ch.webhookUrl)}" placeholder="https://discord.com/api/webhooks/..." oninput="updateChannel(${idx}, 'webhookUrl', this.value)" />
             </div>
-
             <button type="button" class="btn btn-primary btn-sm" onclick="testChannel(${idx})">اختبار Webhook القناة</button>
           </div>
         `)
-        .join("");
-
+        .join("\n");
       const defaultSel = document.getElementById("defaultChannelSelect");
       if (defaultSel) {
         defaultSel.innerHTML = getChannelOptionsHtml(state.settings.defaultChannelId);
       }
     }
-
     function addChannel() {
       state.channels.push({
         id: "ch-" + Date.now(),
@@ -1681,7 +1516,6 @@
       renderWeeklyTasks();
       showToast("تمت إضافة قناة جديدة.", true);
     }
-
     function updateChannel(idx, key, val) {
       state.channels[idx][key] = val;
       saveAllState(false);
@@ -1690,7 +1524,6 @@
         renderWeeklyTasks();
       }
     }
-
     function removeChannel(idx) {
       state.channels.splice(idx, 1);
       saveAllState(false);
@@ -1699,7 +1532,6 @@
       renderWeeklyTasks();
       showToast("تم حذف القناة.", true);
     }
-
     function testChannel(idx) {
       const ch = state.channels[idx];
       dispatchToDiscord({
@@ -1711,7 +1543,6 @@
         label: `اختبار Webhook: ${ch.name}`
       });
     }
-
     function renderSettings() {
       document.getElementById("timezoneSetting").value = "GMT+3 (Asia/Bahrain - Asia/Riyadh)";
       document.getElementById("cycleStartSetting").value = state.settings.cycleStartIso || "2026-12-10T00:00";
@@ -1719,12 +1550,10 @@
       document.getElementById("authUsernameInput").value = state.auth.username || "admin";
       document.getElementById("authPasswordInput").value = "";
     }
-
     function updateSettingsField(key, val) {
       state.settings[key] = val;
       saveAllState(false);
     }
-
     function saveAuthCredentials() {
       const u = document.getElementById("authUsernameInput").value.trim();
       const p = document.getElementById("authPasswordInput").value;
@@ -1739,7 +1568,6 @@
       saveAllState(true);
       document.getElementById("authPasswordInput").value = "";
     }
-
     function renderLogs() {
       const el = document.getElementById("activityLogs");
       if (!el) return;
@@ -1757,9 +1585,8 @@
             <span class="mono" style="font-size:11px; color:var(--text-muted);">${escapeHtml(item.time)}</span>
           </div>
         `)
-        .join("");
+        .join("\n");
     }
-
     function exportConfigJson() {
       const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
       const url = URL.createObjectURL(blob);
@@ -1770,7 +1597,6 @@
       URL.revokeObjectURL(url);
       showToast("تم تصدير ملف الإعدادات JSON.", true);
     }
-
     function importConfigJson(event) {
       const file = event.target.files?.[0];
       if (!file) return;
@@ -1790,7 +1616,6 @@
       };
       reader.readAsText(file);
     }
-
     function renderAll() {
       renderStats();
       renderSections();
@@ -1801,7 +1626,6 @@
       renderSettings();
       renderLogs();
     }
-
     document.addEventListener("DOMContentLoaded", () => {
       const form = document.getElementById("loginForm");
       if (form) {
@@ -1816,7 +1640,6 @@
       }
       mountDashboard();
     });
-
     if (document.readyState === "interactive" || document.readyState === "complete") {
       mountDashboard();
     }
