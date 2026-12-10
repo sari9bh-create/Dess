@@ -3,6 +3,15 @@ export default async function handler(req, res) {
     return res.status(405).json({ ok: false, error: "Method not allowed" });
   }
 
+  let body = req.body;
+  if (typeof body === "string") {
+    try {
+      body = JSON.parse(body);
+    } catch {
+      return res.status(400).json({ ok: false, error: "Invalid JSON body" });
+    }
+  }
+
   const {
     webhookUrl,
     title,
@@ -11,9 +20,10 @@ export default async function handler(req, res) {
     thumbnailUrl,
     imageUrl,
     mentionEveryone
-  } = req.body || {};
+  } = body || {};
 
-  if (!webhookUrl || !String(webhookUrl).startsWith("http")) {
+  const cleanWebhook = String(webhookUrl || "").trim();
+  if (!/^https?:\/\//i.test(cleanWebhook)) {
     return res.status(400).json({ ok: false, error: "Invalid webhookUrl" });
   }
 
@@ -22,7 +32,7 @@ export default async function handler(req, res) {
   const cleanThumb = String(thumbnailUrl || "").trim();
   const cleanImage = String(imageUrl || "").trim();
 
-  if (!cleanText && !cleanTitle && !cleanImage) {
+  if (!cleanText && !cleanTitle && !cleanImage && !mentionEveryone) {
     return res.status(400).json({ ok: false, error: "Empty message payload" });
   }
 
@@ -33,12 +43,12 @@ export default async function handler(req, res) {
     color: embedColor
   };
 
-  if (cleanTitle) embed.title = cleanTitle;
-  if (cleanText) embed.description = cleanText;
-  if (cleanThumb && cleanThumb.startsWith("http")) {
+  if (cleanTitle) embed.title = cleanTitle.slice(0, 256);
+  if (cleanText) embed.description = cleanText.slice(0, 4096);
+  if (/^https?:\/\//i.test(cleanThumb)) {
     embed.thumbnail = { url: cleanThumb };
   }
-  if (cleanImage && cleanImage.startsWith("http")) {
+  if (/^https?:\/\//i.test(cleanImage)) {
     embed.image = { url: cleanImage };
   }
 
@@ -60,7 +70,7 @@ export default async function handler(req, res) {
   }
 
   try {
-    const discordRes = await fetch(webhookUrl, {
+    const discordRes = await fetch(cleanWebhook, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload)
